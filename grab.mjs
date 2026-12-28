@@ -1,0 +1,10 @@
+import { connect } from "./cdp.mjs";
+import { writeFileSync } from "node:fs";
+const cdp = await connect(9334);
+await cdp.send("Runtime.enable");
+const t = Number(process.argv[2]||7);
+await cdp.evaluate(`window.renderFrame(${t})`);
+const url = await cdp.evaluate(`document.getElementById('gl').toDataURL('image/jpeg',0.9)`);
+writeFileSync(`/tmp/grab_${t}.jpg`, Buffer.from(url.split(',')[1],'base64'));
+console.log('saved /tmp/grab_'+t+'.jpg');
+cdp.close();

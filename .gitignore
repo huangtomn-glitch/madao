@@ -1,0 +1,14 @@
+# 渲染帧序列（可复现生成）
+out/frames/
+# 本地产物
+.DS_Store
+*.log
+# 大文件（成片另放 Release / 云盘）
+out/madao_1080p.mp4
+out/madao_silent.mp4
+out/madao_audio.wav
+# 调试脚本
+dbg_*.mjs
+shots/
+sheet/
+src.bak-*/
