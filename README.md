@@ -72,3 +72,8 @@ audio_render.mjs    离线渲染音频
 - Three.js（vendor/ 内置，含 addons 后期 Pass）
 - GSAP（vendor/gsap.min.js）
 - Node.js + ffmpeg（仅离线渲染用）
+
+## 文档
+
+- `docs/prompts/` — 需求方给出的三段提示词原文（原始 32s 需求 / 6 项重构清单 / lookdev 规范），验收依据
+- `docs/notes/` — 工程笔记（文件地图、踩坑、进度）
